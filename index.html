@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Movie List</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="movie-list">
+        <h1>My Favorite Movies</h1>
+        <ul>
+            <li>
+                <span class="name">The Shower</span>
+                <button class="edit">Edit</button>
+                <button class="delete">Delete</button>
+            </li>
+            <li>
+                <span class="name">The Mountain Cats</span>
+                <button class="edit">Edit</button>
+                <button class="delete">Delete</button>
+            </li>
+            <li>
+                <span class="name">Drawn by the Lake</span>
+                <button class="edit">Edit</button>
+                <button class="delete">Delete</button>
+            </li>
+            <li>
+                <span class="name">In The Dark</span>
+                <button class="edit">Edit</button>
+                <button class="delete">Delete</button>
+            </li>
+            <li>
+                <span class="name">Forrest Gump</span>
+                <button class="edit">Edit</button>
+                <button class="delete">Delete</button>
+            </li>
+        </ul>
+    </div>
+
+    <form id="add-movie-form">
+        <input type="text" id="movie-name" placeholder="Add a new movie" required />
+        <button type="submit">Add Movie</button>
+    </form>
+
+    <!-- Optional JS file -->
+    <script src="script.js"></script>
+</body>
+</html>

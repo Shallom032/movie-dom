@@ -1,0 +1,69 @@
+#movie-list {
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-radius: 5px;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url(./image/hn.jpeg);
+}
+#wrapper {
+    background-color: red;
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    border: 3px solid #ccc;
+}
+
+#pagebanner {
+    background-color: #333;
+    color: rgb(74, 15, 151);
+    padding: 10px 0;
+    text-align: center;
+}
+.movie-list ul li {
+    display: flex;
+    justify-content: space-between;
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-radius: 5px;
+}
+.movie-list ul li:hover {
+    border-left: #9361bf solid 2px;
+    background-color: #f4f4f4;
+}
+.delete {
+    color: #350b83;
+    border: none;
+    background-color: #df5b3f;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.delete:hover {
+    background-color: maroon;
+}
+#add-movie input {
+    margin-top: 20px;
+}
+#add-movie button {
+    margin-top: 20px;
+    color: #9bc409;
+    border: none;
+    background-color: #5cb85c;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+#add-movie button:hover {
+    background-color: #4cae4c;
+}form {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+    gap: 10px;
+    align-items: center;
+    background-color: #000;
+}
