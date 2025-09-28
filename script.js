@@ -22,7 +22,7 @@ document.addEventListener("DOMContentLoaded", function () {
         deleteBtn.textContent = "Delete";
 
         // Append to li
-        li.appendChild(span);
+        li.appendChild(span);s
         li.appendChild(editBtn);
         li.appendChild(deleteBtn);
 
