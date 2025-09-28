@@ -17,22 +17,22 @@ body {
     border: 3px solid #ccc;
 }
 
-#pagebanner {
-    background-color: #333;
-    color: rgb(74, 15, 151);
+.movie-list h1 {
+    background-color: #ece5e5;
+    color: rgb(201, 204, 18);
     padding: 10px 0;
     text-align: center;
 }
-.movie-list ul li {
+.movie-list ul li  {
     display: flex;
     justify-content: space-between;
     background-color: #f4f4f4;
     padding: 20px;
     border-radius: 5px;
 }
-.movie-list ul li:hover {
+.movie-list ul li:hover{
     border-left: #9361bf solid 2px;
-    background-color: #f4f4f4;
+    background-color: #f4f4f46e;
 }
 .delete {
     color: #350b83;
@@ -63,6 +63,7 @@ body {
     display: flex;
     justify-content: space-around;
     margin-top: 10px;
+    color: #10af0b;
     gap: 10px;
     align-items: center;
     background-color: #000;
